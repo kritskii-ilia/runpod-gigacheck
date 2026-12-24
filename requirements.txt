@@ -1,0 +1,9 @@
+runpod>=1.7.0
+transformers>=4.44.0
+bitsandbytes>=0.45.0
+accelerate>=0.34.0
+huggingface_hub>=0.24.0
+hf_transfer>=0.1.8
+sentencepiece
+protobuf
+git+https://github.com/ai-forever/gigacheck.git
